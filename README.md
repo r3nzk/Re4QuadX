@@ -7,7 +7,9 @@ Standalone Modding tool made to edit Resident Evil 4 (2005) data, enemy and map/
 [![Github All Releases](https://img.shields.io/github/downloads/r3nzk/Re4QuadX/total.svg)](https://github.com/r3nzk/Re4QuadX/releases/latest)
 
 > [!NOTE]
-This version is not being actively worked on for now, as I am supporting [JADERLINK](https://github.com/JADERLINK/) on the next version of the original Quad editor. Once the new version is released, I will re-fork it and keep the active development. This version is still fully usable as it is, just don’t expect new features anytime soon. (You will get an alert in editor when the new ver. is released).
+> **QuadX is not receiving updates for now.**
+> This version was built on top of the original Quad "NewAge" editor. Since then, I helped [JADERLINK](https://github.com/JADERLINK/) with its latest port to Dear Imgui, which is already out: [RE4 Quad Ultimate Editor](https://github.com/JADERLINK/RE4QuadUltimateEditor).
+> QuadX is still fully usable as it is, just don't expect new features. If I manage to, I'll make a new version in the future, forked from the Ultimate Editor.
 
 ## About:
 QuadX is a 3D editor made to modify core files for most versions of OG RE4. It features a 3D viewport for real-time object manipulation.
